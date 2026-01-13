@@ -1,0 +1,118 @@
+/* ===== GLOBALNE ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #111;   /* ciemne tło siłowni */
+    color: #eee;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #000, #1a1a1a);
+}
+
+.logo {
+    display: block;
+    margin: 0 auto 20px auto;  /* wyśrodkowanie logo */
+    height: 80px;              /* wysokość logo */
+}
+
+header h1 {
+    color: #ff2c2c;            /* czerwony nagłówek */
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+/* ===== SEKCJE ===== */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #1c1c1c;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #ff2c2c;
+    margin-bottom: 15px;
+}
+
+/* ===== LISTY ===== */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* ===== SEKCJA EBOOK (okładka + tekst) ===== */
+.ebook-section {
+    background-color: #1c1c1c;
+}
+
+.ebook-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;          /* na telefonach ułożenie w kolumnę */
+}
+
+.ebook-cover {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.ebook-text {
+    max-width: 500px;
+}
+
+/* ===== PRZYCISK KUP ===== */
+form {
+    text-align: center;
+}
+
+form input[type="submit"] {
+    background-color: #ff2c2c;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #e60000;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    color: #777;
+    font-size: 14px;
+}
+
+/* ===== RESPONSYWNOŚĆ (telefony) ===== */
+@media (max-width: 768px) {
+    .ebook-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .ebook-cover {
+        width: 180px;
+        margin-bottom: 20px;
+    }
+}
